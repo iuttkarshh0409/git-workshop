@@ -1,1 +1,2 @@
 #Git BootCamp Day 1
+"Learned about git history...super excited to implement!"
